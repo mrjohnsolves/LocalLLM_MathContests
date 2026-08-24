@@ -1,0 +1,26 @@
+Model Name,Problem ID,Correct Answer,Extracted Answer,Is Correct,Prompt Tokens,Completion Tokens,Total Tokens,Time Spent (s),Generation Speed (tk/s)
+phi-4.Q6_K.gguf,1,E,E,True,237,439,676,10.96,40.05
+phi-4.Q6_K.gguf,2,B,B,True,236,440,676,10.83,40.64
+phi-4.Q6_K.gguf,3,D,A,False,174,476,650,11.67,40.78
+phi-4.Q6_K.gguf,4,A,A,True,235,814,1049,20.22,40.26
+phi-4.Q6_K.gguf,5,E,E,True,257,853,1110,21.18,40.27
+phi-4.Q6_K.gguf,6,C,E,False,199,825,1024,20.44,40.36
+phi-4.Q6_K.gguf,7,E,E,True,204,619,823,15.31,40.43
+phi-4.Q6_K.gguf,8,B,B,True,221,1393,1614,35.25,39.52
+phi-4.Q6_K.gguf,9,C,C,True,195,1047,1242,26.13,40.06
+phi-4.Q6_K.gguf,10,C,D,False,237,1090,1327,27.17,40.11
+phi-4.Q6_K.gguf,11,E,E,True,195,715,910,17.66,40.48
+phi-4.Q6_K.gguf,12,D,B,False,195,2385,2580,63.46,37.58
+phi-4.Q6_K.gguf,13,D,D,True,272,1093,1365,28.32,38.6
+phi-4.Q6_K.gguf,14,B,N/A,False,202,616,818,15.2,40.52
+phi-4.Q6_K.gguf,15,A,C,False,241,3975,4216,116.31,34.18
+phi-4.Q6_K.gguf,16,D,D,True,201,755,956,18.77,40.23
+phi-4.Q6_K.gguf,17,E,D,False,193,796,989,19.63,40.55
+phi-4.Q6_K.gguf,18,B,B,True,346,809,1155,20.01,40.43
+phi-4.Q6_K.gguf,19,A,C,False,315,2238,2553,59.35,37.71
+phi-4.Q6_K.gguf,20,A,A,True,296,1385,1681,34.97,39.6
+phi-4.Q6_K.gguf,21,C,C,True,245,861,1106,21.44,40.16
+phi-4.Q6_K.gguf,22,B,B,True,213,1206,1419,29.95,40.27
+phi-4.Q6_K.gguf,23,D,N/A,False,197,1122,1319,27.92,40.19
+phi-4.Q6_K.gguf,24,C,B,False,221,1351,1572,33.92,39.83
+phi-4.Q6_K.gguf,25,A,N/A,False,260,1269,1529,31.86,39.83

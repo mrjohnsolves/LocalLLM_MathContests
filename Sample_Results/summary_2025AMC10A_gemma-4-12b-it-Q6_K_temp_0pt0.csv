@@ -1,0 +1,26 @@
+Model Name,Problem ID,Correct Answer,Extracted Answer,Is Correct,Prompt Tokens,Completion Tokens,Total Tokens,Time Spent (s),Generation Speed (tk/s)
+gemma-4-12b-it-Q6_K.gguf,1,E,E,True,180,462,642,10.57,43.72
+gemma-4-12b-it-Q6_K.gguf,2,B,B,True,181,541,722,12.63,42.83
+gemma-4-12b-it-Q6_K.gguf,3,D,D,True,120,712,832,16.3,43.69
+gemma-4-12b-it-Q6_K.gguf,4,A,A,True,182,693,875,16.1,43.04
+gemma-4-12b-it-Q6_K.gguf,5,E,E,True,201,2143,2344,55.87,38.36
+gemma-4-12b-it-Q6_K.gguf,6,C,C,True,139,1256,1395,31.23,40.22
+gemma-4-12b-it-Q6_K.gguf,7,E,E,True,147,564,711,13.19,42.77
+gemma-4-12b-it-Q6_K.gguf,8,B,B,True,162,806,968,18.71,43.09
+gemma-4-12b-it-Q6_K.gguf,9,C,C,True,140,1414,1554,34.69,40.76
+gemma-4-12b-it-Q6_K.gguf,10,C,C,True,169,593,762,14.11,42.04
+gemma-4-12b-it-Q6_K.gguf,11,E,E,True,148,989,1137,23.73,41.68
+gemma-4-12b-it-Q6_K.gguf,12,D,D,True,138,1387,1525,33.78,41.05
+gemma-4-12b-it-Q6_K.gguf,13,D,D,True,213,757,970,17.88,42.33
+gemma-4-12b-it-Q6_K.gguf,14,B,B,True,144,1633,1777,40.31,40.51
+gemma-4-12b-it-Q6_K.gguf,15,A,A,True,179,1040,1219,24.23,42.93
+gemma-4-12b-it-Q6_K.gguf,16,D,D,True,140,890,1030,21.17,42.04
+gemma-4-12b-it-Q6_K.gguf,17,E,E,True,139,1139,1278,27.19,41.9
+gemma-4-12b-it-Q6_K.gguf,18,B,B,True,276,842,1118,20.49,41.09
+gemma-4-12b-it-Q6_K.gguf,19,A,A,True,250,1382,1632,33.97,40.68
+gemma-4-12b-it-Q6_K.gguf,20,A,A,True,246,1143,1389,27.93,40.93
+gemma-4-12b-it-Q6_K.gguf,21,C,C,True,183,1080,1263,25.82,41.82
+gemma-4-12b-it-Q6_K.gguf,22,B,B,True,154,1031,1185,24.13,42.72
+gemma-4-12b-it-Q6_K.gguf,23,D,D,True,140,1260,1400,30.27,41.63
+gemma-4-12b-it-Q6_K.gguf,24,C,C,True,184,1582,1766,39.6,39.95
+gemma-4-12b-it-Q6_K.gguf,25,A,A,True,198,1577,1775,39.04,40.39

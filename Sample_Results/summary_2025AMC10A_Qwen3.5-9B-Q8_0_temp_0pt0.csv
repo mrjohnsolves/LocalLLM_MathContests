@@ -1,0 +1,26 @@
+Model Name,Problem ID,Correct Answer,Extracted Answer,Is Correct,Prompt Tokens,Completion Tokens,Total Tokens,Time Spent (s),Generation Speed (tk/s)
+Qwen3.5-9B-Q8_0.gguf,1,E,E,True,246,661,907,12.56,52.64
+Qwen3.5-9B-Q8_0.gguf,2,B,B,True,244,959,1203,18.62,51.49
+Qwen3.5-9B-Q8_0.gguf,3,D,D,True,187,2872,3059,60.84,47.21
+Qwen3.5-9B-Q8_0.gguf,4,A,A,True,246,1132,1378,22.53,50.24
+Qwen3.5-9B-Q8_0.gguf,5,E,N/A,False,265,4096,4361,89.75,45.64
+Qwen3.5-9B-Q8_0.gguf,6,C,N/A,False,209,4096,4305,90.81,45.11
+Qwen3.5-9B-Q8_0.gguf,7,E,E,True,210,758,968,14.58,52.0
+Qwen3.5-9B-Q8_0.gguf,8,B,B,True,227,1334,1561,26.56,50.22
+Qwen3.5-9B-Q8_0.gguf,9,C,C,True,203,1994,2197,40.96,48.68
+Qwen3.5-9B-Q8_0.gguf,10,C,C,True,245,795,1040,15.3,51.96
+Qwen3.5-9B-Q8_0.gguf,11,E,E,True,204,1546,1750,30.77,50.25
+Qwen3.5-9B-Q8_0.gguf,12,D,N/A,False,206,4096,4302,90.12,45.45
+Qwen3.5-9B-Q8_0.gguf,13,D,D,True,280,1482,1762,30.19,49.09
+Qwen3.5-9B-Q8_0.gguf,14,B,N/A,False,208,4096,4304,89.92,45.55
+Qwen3.5-9B-Q8_0.gguf,15,A,A,True,246,2235,2481,46.06,48.52
+Qwen3.5-9B-Q8_0.gguf,16,D,D,True,204,1455,1659,29.03,50.12
+Qwen3.5-9B-Q8_0.gguf,17,E,E,True,204,1093,1297,21.52,50.79
+Qwen3.5-9B-Q8_0.gguf,18,B,B,True,355,2126,2481,43.29,49.12
+Qwen3.5-9B-Q8_0.gguf,19,A,N/A,False,325,4096,4421,88.89,46.08
+Qwen3.5-9B-Q8_0.gguf,20,A,A,True,311,2319,2630,47.47,48.85
+Qwen3.5-9B-Q8_0.gguf,21,C,A,False,250,4096,4346,88.23,46.43
+Qwen3.5-9B-Q8_0.gguf,22,B,B,True,219,2205,2424,44.82,49.2
+Qwen3.5-9B-Q8_0.gguf,23,D,D,True,206,2916,3122,60.44,48.25
+Qwen3.5-9B-Q8_0.gguf,24,C,N/A,False,247,4096,4343,88.92,46.06
+Qwen3.5-9B-Q8_0.gguf,25,A,N/A,False,266,4096,4362,88.15,46.47
