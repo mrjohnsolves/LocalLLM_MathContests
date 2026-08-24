@@ -1,0 +1,102 @@
+{
+    "1": {
+        "question": "Andy and Betsy both live in Mathville. Andy leaves Mathville on his bicycle at $1{:}30$, traveling due north at a steady $8$ miles per hour. Betsy leaves on her bicycle from the same point at $2{:}30$, traveling due east at a steady $12$ miles per hour. At what time will they be exactly the same distance from their common starting point?\n\n$\\textbf{(A) } 3{:}30 \\qquad \\textbf{(B) } 3{:}45 \\qquad \\textbf{(C) } 4{:}00 \\qquad \\textbf{(D) } 4{:}15 \\qquad \\textbf{(E) } 4{:}30$",
+        "answer": "E"
+    },
+    "2": {
+        "question": "A box contains $10$ pounds of a nut mix that is $50$ percent peanuts, $20$ percent cashews, and $30$ percent almonds. A second nut mix contains $20$ percent peanuts, $40$ percent cashews, and $40$ percent almonds. They are all added together in one box resulting in a new nut mix that has $40$ percent peanuts. How many pounds of cashews are now in the box? \n\n$\\textbf{(A) } 3.5 \\qquad\\textbf{(B) } 4 \\qquad\\textbf{(C) } 4.5 \\qquad\\textbf{(D) } 5 \\qquad\\textbf{(E) } 6$",
+        "answer": "B"
+    },
+    "3": {
+        "question": "How many isosceles triangles are there with positive area whose side lengths are all positive integers and whose longest side has length $2025$?\n\n$\\textbf{(A) } 2025\\qquad\\textbf{(B) } 2026\\qquad\\textbf{(C) } 3012\\qquad\\textbf{(D) } 3037\\qquad\\textbf{(E) } 4050$",
+        "answer": "D"
+    },
+    "4": {
+        "question": "A team of students is going to compete against a team of teachers in a trivia contest. The total number of students and teachers is $15$. Ash, a cousin of one of the students, wants to join the contest. If Ash plays with the students, the average age on that team will increase from $12$ to $14.$ If Ash plays with the teachers, the average age on that team will decrease from $55$ to $52$. How old is Ash?\n\n$\\textbf{(A) } 28\\qquad\\textbf{(B) } 29\\qquad\\textbf{(C) } 30\\qquad\\textbf{(D) } 32\\qquad\\textbf{(E) } 33$",
+        "answer": "A"
+    },
+    "5": {
+        "question": "Consider the sequence of positive integers\n$1, 2, 1, 2, 3, 2, 1, 2, 3, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 2 \\dots$\n\nWhat is the $2025$th term in the sequence?\n\n$\\textbf{(A) } 5 \\qquad\\textbf{(B) } 15 \\qquad\\textbf{(C) } 16 \\qquad\\textbf{(D) } 44 \\qquad\\textbf{(E) } 45$",
+        "answer": "E"
+    },
+    "6": {
+        "question": "In an equilateral triangle each interior angle is trisected by a pair of rays. The intersection of the interiors of the middle $20^{\\circ}$-angle at each vertex is the interior of a convex hexagon. What is the degree measure of the smallest angle of this hexagon?\n\n$\\textbf{(A) } 80 \\qquad\\textbf{(B) } 90 \\qquad\\textbf{(C) } 100 \\qquad\\textbf{(D) } 110 \\qquad\\textbf{(E) } 120$",
+        "answer": "C"
+    },
+    "7": {
+        "question": "Suppose $a$ and $b$ are real numbers. When the polynomial $x^3+x^2+ax+b$ is divided by $x-1$, the remainder is $4$. When the polynomial is divided by $x-2$, the remainder is $6$. What is $b-a$?\n\n$\\textbf{(A) } 14 \\qquad \\textbf{(B) } 15 \\qquad \\textbf{(C) } 16 \\qquad \\textbf{(D) } 17 \\qquad \\textbf{(E) } 18$",
+        "answer": "E"
+    },
+    "8": {
+        "question": "Agnes writes the following four statements on a blank piece of paper.\n\n$\\bullet$ At least one of these statements is true.\n\n$\\bullet$ At least two of these statements are true.\n\n$\\bullet$ At least two of these statements are false.\n\n$\\bullet$ At least one of these statements is false.\n\nEach statement is either true or false. How many false statements did Agnes write on the paper?\n\n$\\textbf{(A) } 0 \\qquad\\textbf{(B) } 1 \\qquad\\textbf{(C) } 2 \\qquad\\textbf{(D) } 3 \\qquad\\textbf{(E) } 4$",
+        "answer": "B"
+    },
+    "9": {
+        "question": "Let $f(x) = 100x^3 - 300x^2 + 200x$. For how many real numbers $a$ does the graph of $y = f(x - a)$ pass through the point $(1, 25)$?\n\n$\\textbf{(A) } 1 \\qquad\\textbf{(B) } 2 \\qquad\\textbf{(C) } 3 \\qquad\\textbf{(D) } 4 \\qquad\\textbf{(E) }$more than $4$",
+        "answer": "C"
+    },
+    "10": {
+        "question": "A semicircle has diameter $\\overline{AB}$ and chord $\\overline{CD}$ of length $16$ parallel to $\\overline{AB}$. A smaller semicircle\nwith diameter on $\\overline{AB}$ and tangent to $\\overline{CD}$ is cut from the larger semicircle, as shown below.\n\nIMAGE SKIPPED\n\nWhat is the area of the resulting figure, shown shaded?\n\n$\\textbf{(A) } 16\\pi \\qquad\\textbf{(B) } 24\\pi \\qquad\\textbf{(C) } 32\\pi \\qquad\\textbf{(D) } 48\\pi \\qquad\\textbf{(E) } 64\\pi$",
+        "answer": "C"
+    },
+    "11": {
+        "question": "The sequence $1,x,y,z$ is arithmetic. The sequence $1,p,q,z$ is geometric. Both sequences are strictly increasing and contain only integers, and $z$ is as small as possible. What is the value of $x+y+z+p+q$?\n\n$\\textbf{(A) } 66 \\qquad\\textbf{(B) } 91 \\qquad\\textbf{(C) } 103 \\qquad\\textbf{(D) } 132 \\qquad\\textbf{(E) } 149$",
+        "answer": "E"
+    },
+    "12": {
+        "question": "Carlos uses a $4$-digit passcode to unlock his computer. In his passcode, exactly one digit is even, exactly one (possibly different) digit is prime, and no digit is $0$. How many $4$-digit passcodes satisfy these conditions?\n\n$\\textbf{(A) } 176 \\qquad\\textbf{(B) } 192 \\qquad\\textbf{(C) } 432 \\qquad\\textbf{(D) } 464 \\qquad\\textbf{(E) } 608$",
+        "answer": "D"
+    },
+    "13": {
+        "question": "In the figure below, the outside square contains infinitely many squares, each of them with the same center and sides parallel to the outside square. The ratio of the side length of a square to the side length of the next inner square is $k,$ where $0 &lt; k &lt; 1.$ The spaces between squares are alternately shaded, as shown in the figure (which is not necessarily drawn to scale).\n\nIMAGE SKIPPED\n\nThe area of the shaded portion of the figure is $64\\%$ of the area of the original square. What is $k?$\n\n$\\textbf{(A) } \\frac 35 \\qquad \\textbf{(B) } \\frac {16}{25} \\qquad \\textbf{(C) } \\frac 23 \\qquad \\textbf{(D) } \\frac 34 \\qquad \\textbf{(E) } \\frac 45$",
+        "answer": "D"
+    },
+    "14": {
+        "question": "Six chairs are arranged around a round table. Two students and two teachers randomly select four of the chairs to sit in. What is the probability that the two students will sit in two adjacent chairs and the two teachers will also sit in two adjacent chairs?\n\n$\\textbf{(A) } \\frac 16 \\qquad \\textbf{(B) } \\frac 15 \\qquad \\textbf{(C) } \\frac 29 \\qquad \\textbf{(D) } \\frac 3{13} \\qquad \\textbf{(E) } \\frac 14$",
+        "answer": "B"
+    },
+    "15": {
+        "question": "In the figure below, $ABEF$ is a rectangle, $\\overline{AD}\\perp\\overline{DE}$, $AF=7$, $AB=1$, and $AD=5$.\n\nIMAGE DESCRIPTION: Diagram where C is the intersection of segments AD and BE.\n\nWhat is the area of $\\triangle ABC$?\n\n$\\textbf{(A) } \\frac{3}{8} \\qquad\\textbf{(B) } \\frac{4}{9} \\qquad\\textbf{(C) } \\frac{1}{8}\\sqrt{13} \\qquad\\textbf{(D) } \\frac{7}{15} \\qquad\\textbf{(E) } \\frac{1}{8}\\sqrt{15}$",
+        "answer": "A"
+    },
+    "16": {
+        "question": "There are three jars. Each of three coins is placed in one of the three jars, chosen at random and independently of the placement of the other coins. What is the expected number of coins in a jar with the most coins?\n\n$\\textbf{(A) } \\frac{4}{3}\\qquad\\textbf{(B) } \\frac{13}{9}\\qquad\\textbf{(C) } \\frac{5}{8}\\qquad\\textbf{(D) } \\frac{17}{9}\\qquad\\textbf{(E) } 2$",
+        "answer": "D"
+    },
+    "17": {
+        "question": "Let $N$ be the unique positive integer such that dividing $273436$ by $N$ leaves a remainder of $16$ and dividing $272760$ by $N$ leaves a remainder of $15$. What is the tens digit of $N$?\n\n$\\textbf{(A) } 0 \\qquad\\textbf{(B) } 1 \\qquad\\textbf{(C) } 2 \\qquad\\textbf{(D) } 3 \\qquad\\textbf{(E) } 4$",
+        "answer": "E"
+    },
+    "18": {
+        "question": "The harmonic mean of a collection of numbers is the reciprocal of the arithmetic mean of the reciprocals of the numbers in the collection. For example, the harmonic mean of $4,4,$ and $5$ is\n\n\\[\\frac{1}{\\frac{1}{3}(\\frac{1}{4}+\\frac{1}{4}+\\frac{1}{5})}=\\frac{30}{7}.\\]\n\nWhat is the harmonic mean of all the real roots of the $4050$th degree polynomial\n\n\\[\\prod_{k=1}^{2025} (kx^2-4x-3)=(x^2-4x-3)(2x^2-4x-3)(3x^2-4x-3)...(2025x^2-4x-3)?\\]\n\n$\\textbf{(A) } -\\frac{5}{3}\\qquad\\textbf{(B) } -\\frac{3}{2}\\qquad\\textbf{(C) } -\\frac{6}{5}\\qquad\\textbf{(D) } -\\frac{5}{6}\\qquad\\textbf{(E) } -\\frac{2}{3}$",
+        "answer": "B"
+    },
+    "19": {
+        "question": "An array of numbers is constructed beginning with the numbers $-1$, $3$, and $1$ in the top row. Each adjacent pair of numbers is summed to produce a number in the next row. Each row begins and ends with $-1$ and $1,$ respectively.\n\n\\[\\large{-1}\\qquad\\large{3}\\qquad\\large{1}\\] \n\\[\\large{-1}\\qquad\\large{2}\\qquad\\large{4}\\qquad\\large{1}\\] \n\\[\\large{-1}\\qquad\\large{1}\\qquad\\large{6}\\qquad\\large{5}\\qquad\\large{1}\\]\nIf the process continues, one of the rows will sum to $12{,}288$. In that row, what is the third number from the left?\n\n$\\textbf{(A) } -29\\qquad\\textbf{(B) } -21\\qquad\\textbf{(C) } -14\\qquad\\textbf{(D) } -18\\qquad\\textbf{(E) } -3$",
+        "answer": "A"
+    },
+    "20": {
+        "question": "A silo (right circular cylinder) with diameter 20 meters stands in a field. MacDonald is located 20 meters west and 15 meters south of the center of the silo. McGregor is located 20 meters east and $g &gt; 0$ meters south of the center of the silo. The line of sight between MacDonald and McGregor is tangent to the silo. The value of g can be written as $\\frac{a\\sqrt{b}-c}{d}$, where $a,b,c,$ and $d$ are positive integers, $b$ is not divisible by the square of any prime, and $d$ is relatively prime to the greatest common divisor of $a$ and $c$. What is $a+b+c+d$?\n\n$\\textbf{(A) } 119 \\qquad\\textbf{(B) } 120 \\qquad\\textbf{(C) } 121 \\qquad\\textbf{(D) } 122 \\qquad\\textbf{(E) } 123$",
+        "answer": "A"
+    },
+    "21": {
+        "question": "A set of numbers is called sum-free if whenever $x$ and $y$ are (not necessarily distinct) elements of the set, $x+y$ is not an element of the set. For example, $\\{1,4,6\\}$ and the empty set are sum-free, but $\\{1,4,5\\}$ is not. What is the greatest possible number of elements in a sum-free subset of $\\{1,2,3,...,20\\}$?\n\n$\\textbf{(A) } 8 \\qquad\\textbf{(B) } 9 \\qquad\\textbf{(C) } 10 \\qquad\\textbf{(D) } 11 \\qquad\\textbf{(E) } 12$",
+        "answer": "C"
+    },
+    "22": {
+        "question": "A circle of radius $r$ is surrounded by three circles, whose radii are 1, 2, and 3, all externally tangent to the inner circle and externally tangent to each other, as shown in the diagram below.\n\nIMAGE SKIPPED\n\nWhat is $r$?\n\n$\\textbf{(A) }\\frac{1}{4}\\qquad\\textbf{(B) }\\frac{6}{23}\\qquad\\textbf{(C) }\\frac{3}{11}\\qquad\\textbf{(D) }\\frac{5}{17}\\qquad\\textbf{(E) }\\frac{3}{10}$",
+        "answer": "B"
+    },
+    "23": {
+        "question": "Triangle $\\triangle ABC$ has side lengths $AB = 80$, $BC = 45$, and $AC = 75$. The bisector of $\\angle B$ and the altitude to side $\\overline{AB}$ intersect at point $P$. What is $BP$?\n\n$\\textbf{(A) } 18\\qquad\\textbf{(B) } 19\\qquad\\textbf{(C) } 20\\qquad\\textbf{(D) } 21\\qquad\\textbf{(E) } 22$",
+        "answer": "D"
+    },
+    "24": {
+        "question": "Call a positive integer fair if no digit is used more than once, it has no $0$s, and no digit is adjacent to two greater digits. For example, $196, 23$ and $12463$ are fair, but $1546, 320,$ and $34321$ are not. How many fair positive integers are there?\n\n$\\textbf{(A) } 511 \\qquad \\textbf{(B) } 2584 \\qquad \\textbf{(C) } 9841 \\qquad \\textbf{(D) } 17711 \\qquad \\textbf{(E) } 19682$",
+        "answer": "C"
+    },
+    "25": {
+        "question": "A point $P$ is chosen at random inside square $ABCD$. The probability that $\\overline{AP}$ is neither the shortest nor the longest side of $\\triangle APB$ can be written as $\\frac{a + b \\pi - c \\sqrt{d}}{e}$, where $a, b, c, d,$ and $e$ are positive integers, $\\text{gcd}(a, b, c, e) = 1$, and $d$ is not divisible by the square of a prime. What is $a+b+c+d+e$?\n\n$\\textbf{(A) }25 \\qquad \\textbf{(B) }26 \\qquad \\textbf{(C) }27 \\qquad \\textbf{(D) }28 \\qquad \\textbf{(E) }  29 \\qquad$",
+        "answer": "A"
+    }
+}
