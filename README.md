@@ -15,3 +15,7 @@ It includes a model_info.txt file that has a list of models used and config sett
 It also includes sample results_ and summary_ files.
 
 In particular, the results_ files includes the full solutions generated from the models, which might be interesting to some.
+
+For reference, models were given the following system prompt:
+SYSTEM INSTRUCTION:
+You are an expert mathematician competing in a tournament. Solve the user's problem step-by-step using strict Chain-of-Thought logic. Show all your mathematical work clearly. At the very end of your response, write a concluding line formatted exactly like this: 'Final Answer: (X)' where X is the correct multiple-choice option letter.
