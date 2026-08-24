@@ -2,7 +2,7 @@
 LOCAL BINARY FILE: Qwen3.8-27B-UD-Q4_K_M.gguf
 ================================================================================
 CONFIGURATION SETTINGS:
-  MODEL_PATH: C:\Users\jlens\.cache\huggingface\hub\models--unsloth--Qwen3.8-27B-GGUF\snapshots\4ca720788d1e01f1bff70c033e0d0028fd02e502\Qwen3.8-27B-UD-Q4_K_M.gguf
+  MODEL_PATH: ~\.cache\huggingface\hub\models--unsloth--Qwen3.8-27B-GGUF\snapshots\4ca720788d1e01f1bff70c033e0d0028fd02e502\Qwen3.8-27B-UD-Q4_K_M.gguf
   N_GPU_LAYERS: 34
   N_CTX: 12288
   CHAT_FORMAT: chatml
