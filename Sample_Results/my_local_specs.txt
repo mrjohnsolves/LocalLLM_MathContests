@@ -1,0 +1,5 @@
+Results in this folder were run on a computer with:
+- 4070 Ti Super with 16 GB VRAM
+- 32 GB DDR5
+
+Optimizing the performance of the models was not the main focus of this project.
