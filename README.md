@@ -10,7 +10,7 @@ There are three Python scripts (used Gemini's help to generate):
 
 I also included the 2025 AMC 10A files in .json format. Note, images were skipped except for Problem 15 where a description as given. (All other questions described the problem fully, but in Problem 15 additional information was included in the image. This additional image is summarized in the description).
 
-The Sample and Results Folder contains the results used to create the blog post listed above.
+The Sample_Results Folder contains the results used to create the blog post listed above.
 It includes a model_info.txt file that has a list of models used and config settings (as used in the solve_problem_set.py script).
 It also includes sample results_ and summary_ files.
 
