@@ -2,7 +2,7 @@
 LOCAL BINARY FILE: Qwen2.5-Math-7B-Instruct.Q8_0.gguf
 ================================================================================
 CONFIGURATION SETTINGS:
-  MODEL_PATH: C:\Users\jlens\.cache\huggingface\hub\models--QuantFactory--Qwen2.5-Math-7B-Instruct-GGUF\snapshots\fcdf86fc2af9d8e96e9c819a50259c096da7f713\Qwen2.5-Math-7B-Instruct.Q8_0.gguf
+  MODEL_PATH: ~\.cache\huggingface\hub\models--QuantFactory--Qwen2.5-Math-7B-Instruct-GGUF\snapshots\fcdf86fc2af9d8e96e9c819a50259c096da7f713\Qwen2.5-Math-7B-Instruct.Q8_0.gguf
   N_GPU_LAYERS: -1
   N_CTX: 12288
   CHAT_FORMAT: chatml

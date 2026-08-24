@@ -2,7 +2,7 @@
 LOCAL BINARY FILE: phi-4.Q6_K.gguf
 ================================================================================
 CONFIGURATION SETTINGS:
-  MODEL_PATH: C:\Users\jlens\.cache\huggingface\hub\models--MaziyarPanahi--phi-4-GGUF\snapshots\7b3c692e11c2028dd77bd2c22ecc651fb1a32261\phi-4.Q6_K.gguf
+  MODEL_PATH: ~\.cache\huggingface\hub\models--MaziyarPanahi--phi-4-GGUF\snapshots\7b3c692e11c2028dd77bd2c22ecc651fb1a32261\phi-4.Q6_K.gguf
   N_GPU_LAYERS: -1
   N_CTX: 12288
   CHAT_FORMAT: chatml
